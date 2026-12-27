@@ -3,6 +3,17 @@
 Application web de gestion d'un club étudiant : membres, cartes de membre, événements,
 ateliers et avis. Stack **MongoDB, Express, React, Node.js**, sécurisée par **JWT** et **bcrypt**.
 
+## Liens en ligne
+
+| | URL |
+|---|---|
+| Application (Vercel) | https://club-etudiant-mern.vercel.app |
+| API (Render) | https://club-etudiant-mern.onrender.com |
+| Code source (GitHub) | https://github.com/fethibenhlima-ctrl/club-etudiant-mern |
+
+> L'API est hébergée sur l'offre gratuite de Render : après une période d'inactivité,
+> la première requête peut prendre environ 50 secondes.
+
 ## 1. Les 5 modèles (MongoDB / Mongoose)
 
 | # | Modèle | Champs principaux | Relation |
